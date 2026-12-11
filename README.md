@@ -8,9 +8,7 @@ ABOUT THIS REPOSITORY
 This repository contains my C programming practice programs and coding exercises.     
 
 
-PROGRAMS INCLUDED     
-1.Block, Line and Star Pattern     
-2.Finding Number of Cows and Hens     
+  
 
 
 SKILLS I'M DEVELOPING     
